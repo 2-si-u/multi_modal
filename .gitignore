@@ -1,1 +1,23 @@
 *.pth
+
+# 데이터셋
+dog_breeds_120/
+datasets/
+data/
+
+# 모델 가중치
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.onnx
+weights/
+
+# 캐시 및 임시 파일
+.ipynb_checkpoints/
+__pycache__/
+.cache/
+
+# 환경변수 및 압축파일
+.env
+*.zip
