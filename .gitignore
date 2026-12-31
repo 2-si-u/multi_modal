@@ -21,3 +21,5 @@ __pycache__/
 # 환경변수 및 압축파일
 .env
 *.zip
+
+**/deepfake-and-real-images/
